@@ -1,0 +1,58 @@
+/* Admin Bookings Table Styles */
+.wp-list-table .column-date {
+    width: 15%;
+}
+
+.wp-list-table .column-time {
+    width: 15%;
+}
+
+.wp-list-table .column-court {
+    width: 10%;
+}
+
+.wp-list-table .column-customer {
+    width: 20%;
+}
+
+.wp-list-table .column-contact {
+    width: 20%;
+}
+
+.wp-list-table .column-price {
+    width: 10%;
+}
+
+.wp-list-table .column-actions {
+    width: 10%;
+}
+
+/* Filter Form Styles */
+.tablenav.top {
+    margin: 15px 0;
+}
+
+.tablenav .actions {
+    padding: 2px 0;
+}
+
+.tablenav .actions select,
+.tablenav .actions input[type="date"] {
+    margin: 0 4px;
+    vertical-align: middle;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 782px) {
+    .tablenav .actions {
+        display: block;
+        margin-bottom: 10px;
+    }
+    
+    .tablenav .actions select,
+    .tablenav .actions input[type="date"] {
+        display: block;
+        margin: 4px 0;
+        width: 100%;
+    }
+}
